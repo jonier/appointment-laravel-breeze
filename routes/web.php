@@ -7,6 +7,7 @@ use Inertia\Inertia;
 
 use App\Http\Controllers\BusinessController;
 use App\Http\Controllers\AppointmentController;
+use App\Http\Controllers\ProductController;
 
 Route::get('/', function () {
     return Inertia::render('Welcome', [
@@ -28,6 +29,8 @@ Route::middleware('auth')->group(function () {
     Route::post('/geocode', [BusinessController::class, 'geocode'])->name('geocode');
     Route::resource('businesses', BusinessController::class);
     Route::resource('businesses.appointments', AppointmentController::class);
+
+    Route::resource('products', ProductController::class);
 });
 
 require __DIR__.'/auth.php';

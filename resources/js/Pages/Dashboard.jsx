@@ -24,6 +24,12 @@ export default function Dashboard() {
                             >
                                 Go to Businesses
                             </Link>
+                            <Link
+                                href={route('products.index')}
+                                className="inline-flex items-center rounded-md bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-700"
+                            >
+                                Go to Products
+                            </Link>
                         </div>
                     </div>
                 </div>
